@@ -1,5 +1,7 @@
 # figma-design-workflow
 
+[![skills.sh](https://skills.sh/b/BeathovenGala/figma-design-workflow)](https://skills.sh/BeathovenGala/figma-design-workflow)
+
 A portable agent skill for Figma design work and Figma ↔ code porting.
 
 It covers the workflow around the Figma tools:
